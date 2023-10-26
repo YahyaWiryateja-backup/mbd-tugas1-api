@@ -23,7 +23,7 @@ return function (ContainerBuilder $containerBuilder) {
                 ],
                 'db' => [
                     'host' => '127.0.0.1',
-                    'dbname' => 'dbpenerbangan',
+                    'dbname' => 'dbpesawat',
                     'user' => 'root',
                     'password' => '',
                 ]
